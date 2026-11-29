@@ -92,10 +92,64 @@ export const googleReviewsUrl = "https://maps.app.goo.gl/YMLQEe5VrA4mTRJS6";
 
 export const reviews = [
   {
+    "name": "Graeme Dewar",
+    "service": "Google review",
+    "rating": 5,
+    "text": "I called Fibre and Data Cabling to do a long pre-lead in (due to collapsed builder conduit) and to locate the new FTTP connection better inside the house. He gave me an estimate and had already cleared the way to be ready to do the work on the spot. There was no push but the price was persuasive and I had higher estimates from others before. It was a long day, manual trenching (and filling in after), outdoor conduit to the garage, in the upper story roof, drilling through walls, setting ready for NBN. And in the end despite the day getting on, he insisted on vacuuming, splice testing the optic fibre, and neatly tying off leads. Brilliant service, and at a reasonable price too. I went from wondering how we could do it, to being completely satisfied as to the solution and execution. Looking forward now to NBN coming, and having new FTTP fast internet in 2 weeks time. I'm happy to recommend K to anyone needing this work. Well done."
+  },
+  {
+    "name": "Jason Thomas",
+    "service": "Google review",
+    "rating": 5,
+    "text": "Kaushal installed an NBN pathway and ethernet cabling in multiple places around the house, upstairs and downstairs. I wanted the old phone and internet connection to be replaced with ethernet so Kaushal organised to come back after the NBN install to swap it out without charging for an extra callout. He gave a fast, quality, professional service that I'm very happy with."
+  },
+  {
+    "name": "IGA HWYC LG",
+    "service": "Google review",
+    "rating": 5,
+    "text": "Great Service, Fast Response"
+  },
+  {
+    "name": "Andrew Giammo",
+    "service": "Google review",
+    "rating": 5,
+    "text": "Fibre and Data cabling did a great job. Come out on a Saturday and sorted out the comms issue. Definitely call again when needed."
+  },
+  {
+    "name": "Thiêm Mã Vĩnh",
+    "service": "Google review",
+    "rating": 5,
+    "text": "I needed an FTTP pathway installed for my NBN connection and he made it easy. He came out to quote, and I was able to book him in for the very next day. The turnaround from quote to completion was impressively fast, and the finished work is clean and neat. Highly recommend for anyone needing an FTTP pathway sorted without the hassle."
+  },
+  {
+    "name": "P B",
+    "service": "Google review",
+    "rating": 5,
+    "text": "Excellent service at reasonable price. Definitely recommended for data cabling."
+  },
+  {
+    "name": "Micky P",
+    "service": "Google review",
+    "rating": 5,
+    "text": "I had the best service from them. They installed my NBN and both Kaushal and Dhruvil was very professional and kind."
+  },
+  {
     "name": "Caroline Doggett",
     "service": "Google review",
     "rating": 5,
     "text": "Good service, punctual professional. Highly recommend"
+  },
+  {
+    "name": "Nhu Xiu (Sammy)",
+    "service": "Google review",
+    "rating": 5,
+    "text": "Lifesavers! Spent a whole week dealing with my internet provider and electricians with no luck getting our NBN working. Called this team in the morning, and they came out the very same afternoon and fixed everything quickly and professionally. Can't recommend them enough!"
+  },
+  {
+    "name": "Aaron Larkin",
+    "service": "Google review",
+    "rating": 5,
+    "text": "An absolute legend of a guy. He came to my house and fixed an issue no one else could get close to. He said he'd fault find for free and only charge if he could fix the issue. Where can you find customer service like that anymore? He's a great guy and I'd happily recommend him to anyone."
   },
   {
     "name": "Simon Beaumont",
