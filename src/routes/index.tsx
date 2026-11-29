@@ -134,6 +134,27 @@ function Home() {
         </div>
       </section>
 
+      <section className="container-page py-16 lg:py-20">
+        <h2 className="text-2xl font-semibold">Home internet and office network cabling in Perth</h2>
+        <p className="mt-4 max-w-3xl text-muted-foreground">
+          Looking for an Ethernet wall socket, cabling to a different room or a network cabinet for your business?
+          Choose the service that matches your project, or send us photos and your Perth suburb for a quote.
+        </p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2">
+          {[
+            { slug: "data-cabling", title: "Home Ethernet cabling and RJ45 data outlets", text: "Cat6 data points for home offices, smart TVs and gaming desks, with cable runs between rooms and floors. Discuss cabling to a preferred router location or Wi-Fi access point." },
+            { slug: "network-cabling", title: "Office data cabling, racks and network cabinets", text: "Network outlets, patch panels and communications cabinets for office moves, shop fitouts and workplace refurbishments. Share your floor plan and proposed equipment locations." },
+            { slug: "nbn-fttp-pathway", title: "NBN fibre pathways for new homes and upgrades", text: "Internal fibre pathways and conduit routes for FTTP upgrades, new builds and renovations, including proposed upstairs connection locations." },
+            { slug: "fibre-optic-installation", title: "Fibre optic cabling for homes and businesses", text: "Fibre cable installation, termination and links between buildings. For an existing damaged cable, see our fibre splicing and repair services." },
+          ].map((item) => (
+            <Link key={item.slug} to="/services/$slug" params={{ slug: item.slug }} className="rounded-xl border border-border p-6 hover:shadow-lift">
+              <h3 className="font-display text-lg font-semibold text-brand">{item.title}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.text}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {/* About */}
       <section className="container-page py-16 lg:py-20">
         <div className="grid items-center gap-12 lg:grid-cols-2">
