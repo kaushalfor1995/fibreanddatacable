@@ -117,6 +117,16 @@ export const services: Service[] = [
     },
     quoteDetails:
       "Tell us your Perth suburb, how many Ethernet outlets you need, where they should go and where your router or patch panel sits. Mention if any cable runs need to go between floors.",
+    questions: [
+      {
+        q: "Can you fit RJ45 wall outlets where cables have already been run?",
+        a: "Send photos of the existing cable ends, the proposed outlet positions and where the cables run back to. We can assess the existing cabling and discuss termination, labelling and testing before confirming a quote. Include your Perth suburb and the number of outlets required.",
+      },
+      {
+        q: "What information helps when an Ethernet wall socket is not working?",
+        a: "Tell us which outlet is affected, whether it previously worked and whether other wired connections still work. Include photos of the outlet and the router or patch panel connections. These details help us discuss whether a cabling assessment is appropriate; an internet problem does not always mean the fixed cable needs replacing.",
+      },
+    ],
     relatedSlugs: ["network-cabling", "nbn-fttp-pathway", "network-maintenance"],
     image: cat6Outlet,
     alt: "Professionally installed Cat6 Ethernet RJ45 wall outlet on a clean white wall",
@@ -175,7 +185,7 @@ export const services: Service[] = [
     icon: "RadioTower",
     short: "New estate, MDU and commercial NBN infrastructure delivered to network standards.",
     description:
-      "NBN infrastructure works for developments, multi-dwelling units and commercial sites, including conduit networks, pit installation, hauling and pathway provisioning to the standards required for network acceptance.",
+      "NBN infrastructure works for developments, multi-dwelling units and commercial sites, including conduit networks, hauling and pathway provisioning to the standards required for network acceptance.",
     image: "/job-photos/nbn-connection-enclosure.jpg",
     alt: "Open NBN connection enclosure showing telecommunications infrastructure and cable routing",
     points: [
@@ -207,7 +217,7 @@ export const services: Service[] = [
     icon: "HardHat",
     short: "Trenching, boring, road crossings and reinstatement for telecommunications projects.",
     description:
-      "Civil works supporting telecommunications delivery — trenching, directional boring, driveway and road crossings, pit installation, traffic management coordination and full reinstatement, delivered safely and to specification.",
+      "Civil works supporting telecommunications delivery — trenching, directional boring, driveway and road crossings, traffic management coordination and full reinstatement, delivered safely and to specification.",
     image: trenchConduit,
     alt: "White telecommunications conduit laid in a neat residential trench",
     points: [
@@ -245,7 +255,7 @@ export const services: Service[] = [
     points: [
       "OTDR fault location",
       "Emergency splicing and jointing",
-      "Damaged conduit and pit repair",
+      "Damaged conduit repair",
       "Rapid Perth metro response",
     ],
   },
