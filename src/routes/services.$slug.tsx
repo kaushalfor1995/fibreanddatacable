@@ -152,6 +152,19 @@ function ServiceDetail() {
         </section>
       )}
 
+      {service.slug === "fibre-optic-installation" && (
+        <section className="container-page pb-16 lg:pb-20">
+          <h2 className="text-xl font-semibold">Already have a damaged fibre cable?</h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+            If your enquiry concerns an existing damaged cable rather than a new installation, see our{" "}
+            <Link to="/services/$slug" params={{ slug: "emergency-fibre-repairs" }} className="text-brand underline">
+              fibre cable repair service
+            </Link>
+            . Include your Perth suburb and a brief description of the problem when requesting an assessment.
+          </p>
+        </section>
+      )}
+
       <section className="bg-surface py-16">
         <div className="container-page">
           <h2 className="text-2xl font-semibold">Related services</h2>
