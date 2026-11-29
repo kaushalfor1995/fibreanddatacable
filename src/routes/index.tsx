@@ -13,9 +13,9 @@ import { services } from "@/lib/services";
 import { faqs, processSteps, site, whyChooseUs } from "@/lib/site";
 
 const url = "https://fibreanddatacable.com.au/";
-const title = "NBN Box Relocation & Data Cabling Perth | Fibre & Data Cabling";
+const title = "Data Cabling Perth | Home Ethernet & NBN Cabling";
 const description =
-  "NBN box relocation, FTTP pathways and Cat6 Ethernet data points in Perth. Cabling for homes, home offices and shop fitouts. Free quotes. Call 0470 661 700.";
+  "Perth data cabling for homes and offices: Cat6 Ethernet outlets, network cabling, NBN box relocation and FTTP pathways. Request a free quote.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -73,7 +73,7 @@ function Home() {
               <ShieldCheck className="size-3.5" /> Perth, Western Australia
             </span>
             <h1 className="mt-5 text-4xl leading-tight font-semibold text-balance sm:text-5xl">
-              NBN Box Relocation &amp; Data Cabling in Perth
+              Data Cabling &amp; NBN Services in Perth
             </h1>
             <p className="mt-5 max-w-xl text-base text-muted-foreground sm:text-lg">
               Need your NBN box moved, an FTTP pathway installed or a Cat6 data point for your
