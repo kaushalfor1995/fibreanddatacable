@@ -92,6 +92,9 @@ try {
 
   return (
     <form onSubmit={onSubmit} noValidate className="rounded-xl border border-border bg-card p-6 shadow-card sm:p-8">
+      <p className="mb-6 rounded-lg bg-brand-soft p-4 text-base">
+        To claim this offer, mention <strong>FIBRE50</strong> in your message when requesting your quote.
+      </p>
       <div className="grid gap-5 sm:grid-cols-2">
         <Field label="Name" name="name" error={errors.name} required>
           <Input id="name" name="name" autoComplete="name" maxLength={100} />
