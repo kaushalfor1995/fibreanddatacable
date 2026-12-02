@@ -152,6 +152,17 @@ function ServiceDetail() {
         </section>
       )}
 
+      {service.slug === "data-cabling" && (
+        <section className="container-page pb-16 lg:pb-20">
+          <div className="rounded-xl border border-border bg-surface p-6">
+            <h2 className="text-xl font-semibold">Planning Ethernet points for your home?</h2>
+            <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+              Read our <Link to="/guides/ethernet-data-points-perth" className="text-brand underline">Perth home Ethernet data point guide</Link> for outlet locations, upstairs cable routes, Wi-Fi considerations and a quote checklist.
+            </p>
+          </div>
+        </section>
+      )}
+
       {service.slug === "fibre-optic-installation" && (
         <section className="container-page pb-16 lg:pb-20">
           <h2 className="text-xl font-semibold">Already have a damaged fibre cable?</h2>

@@ -17,6 +17,7 @@ import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
+import { Route as GuidesEthernetDataPointsPerthRouteImport } from './routes/guides.ethernet-data-points-perth'
 import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as ServicesSlugRouteImport } from './routes/services.$slug'
 
@@ -60,6 +61,12 @@ const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
   path: '/terms-and-conditions',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GuidesEthernetDataPointsPerthRoute =
+  GuidesEthernetDataPointsPerthRouteImport.update({
+    id: '/guides/ethernet-data-points-perth',
+    path: '/guides/ethernet-data-points-perth',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ServicesIndexRoute = ServicesIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -80,6 +87,7 @@ export interface FileRoutesByFullPath {
   '/reviews': typeof ReviewsRoute
   '/services': typeof ServicesRouteWithChildren
   '/terms-and-conditions': typeof TermsAndConditionsRoute
+  '/guides/ethernet-data-points-perth': typeof GuidesEthernetDataPointsPerthRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/services/': typeof ServicesIndexRoute
 }
@@ -91,6 +99,7 @@ export interface FileRoutesByTo {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/reviews': typeof ReviewsRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
+  '/guides/ethernet-data-points-perth': typeof GuidesEthernetDataPointsPerthRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/services': typeof ServicesIndexRoute
 }
@@ -104,6 +113,7 @@ export interface FileRoutesById {
   '/reviews': typeof ReviewsRoute
   '/services': typeof ServicesRouteWithChildren
   '/terms-and-conditions': typeof TermsAndConditionsRoute
+  '/guides/ethernet-data-points-perth': typeof GuidesEthernetDataPointsPerthRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/services/': typeof ServicesIndexRoute
 }
@@ -118,6 +128,7 @@ export interface FileRouteTypes {
     | '/reviews'
     | '/services'
     | '/terms-and-conditions'
+    | '/guides/ethernet-data-points-perth'
     | '/services/$slug'
     | '/services/'
   fileRoutesByTo: FileRoutesByTo
@@ -129,6 +140,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/reviews'
     | '/terms-and-conditions'
+    | '/guides/ethernet-data-points-perth'
     | '/services/$slug'
     | '/services'
   id:
@@ -141,6 +153,7 @@ export interface FileRouteTypes {
     | '/reviews'
     | '/services'
     | '/terms-and-conditions'
+    | '/guides/ethernet-data-points-perth'
     | '/services/$slug'
     | '/services/'
   fileRoutesById: FileRoutesById
@@ -154,6 +167,7 @@ export interface RootRouteChildren {
   ReviewsRoute: typeof ReviewsRoute
   ServicesRoute: typeof ServicesRouteWithChildren
   TermsAndConditionsRoute: typeof TermsAndConditionsRoute
+  GuidesEthernetDataPointsPerthRoute: typeof GuidesEthernetDataPointsPerthRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -214,6 +228,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsAndConditionsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guides/ethernet-data-points-perth': {
+      id: '/guides/ethernet-data-points-perth'
+      path: '/guides/ethernet-data-points-perth'
+      fullPath: '/guides/ethernet-data-points-perth'
+      preLoaderRoute: typeof GuidesEthernetDataPointsPerthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/': {
       id: '/services/'
       path: '/'
@@ -254,6 +275,7 @@ const rootRouteChildren: RootRouteChildren = {
   ReviewsRoute: ReviewsRoute,
   ServicesRoute: ServicesRouteWithChildren,
   TermsAndConditionsRoute: TermsAndConditionsRoute,
+  GuidesEthernetDataPointsPerthRoute: GuidesEthernetDataPointsPerthRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
