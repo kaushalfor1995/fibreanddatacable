@@ -48,14 +48,14 @@ function Gallery() {
           </div>
           <div className="grid gap-6 p-5 sm:p-8 md:grid-cols-2">
             <figure className="overflow-hidden rounded-xl border border-blue-100 bg-white">
-              <a href="/job-photos/nbn-backup-before.webp" target="_blank" rel="noopener noreferrer" aria-label="View before installation photo full size">
-                <img src="/job-photos/nbn-backup-before.webp" alt="Before: indoor NBN connection box with no backup power unit mounted beneath it" width="1152" height="1536" loading="lazy" className="aspect-[3/4] w-full object-contain" />
+              <a href="/job-photos/nbn-backup-before.svg" target="_blank" rel="noopener noreferrer" aria-label="View before installation photo full size">
+                <img src="/job-photos/nbn-backup-before.svg" alt="Before: indoor NBN connection box with no backup power unit mounted beneath it" width="1152" height="1536" loading="lazy" className="aspect-[3/4] w-full object-contain" />
               </a>
               <figcaption className="px-5 py-4"><span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-slate-700">Before</span><p className="mt-3 text-sm text-slate-600">Existing indoor NBN connection box.</p></figcaption>
             </figure>
             <figure className="overflow-hidden rounded-xl border border-blue-200 bg-white">
-              <a href="/job-photos/nbn-backup-after.webp" target="_blank" rel="noopener noreferrer" aria-label="View after installation photo full size">
-                <img src="/job-photos/nbn-backup-after.webp" alt="After: NBN backup power unit installed on the wall beneath the indoor connection box" width="1152" height="1536" loading="lazy" className="aspect-[3/4] w-full object-contain" />
+              <a href="/job-photos/nbn-backup-after.svg" target="_blank" rel="noopener noreferrer" aria-label="View after installation photo full size">
+                <img src="/job-photos/nbn-backup-after.svg" alt="After: NBN backup power unit installed on the wall beneath the indoor connection box" width="1152" height="1536" loading="lazy" className="aspect-[3/4] w-full object-contain" />
               </a>
               <figcaption className="px-5 py-4"><span className="rounded-full bg-blue-700 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">After</span><p className="mt-3 text-sm text-slate-600">Backup power unit installed beneath the connection box.</p></figcaption>
             </figure>
