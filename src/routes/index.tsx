@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Phone, ShieldCheck, Star, Clock, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -50,13 +50,6 @@ export const Route = createFileRoute("/")({
 const featured = services[0]!;
 
 function Home() {
-  const heroVideo = useRef<HTMLVideoElement>(null);
-  const [videoPlaying, setVideoPlaying] = useState(false);
-  useEffect(() => {
-    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      heroVideo.current?.play().then(() => setVideoPlaying(true)).catch(() => {});
-    }
-  }, []);
   useEffect(() => {
     const container = document.getElementById("soro-blog");
     if (!container) return;
@@ -81,20 +74,16 @@ function Home() {
         </div>
       </section>
       {/* Hero */}
-      <section className="relative isolate overflow-hidden bg-slate-950 text-white">
-        <video ref={heroVideo} muted loop playsInline preload="metadata" poster="/videos/cabling-poster.jpg" aria-hidden="true" className="absolute inset-0 -z-20 h-full w-full object-cover motion-reduce:hidden">
-          <source src="/videos/cabling-work.mp4" type="video/mp4" />
-        </video>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-950/90 via-slate-950/75 to-slate-950/45" />
-        <div className="container-page relative py-20 lg:py-28">
-          <div className="max-w-2xl">
+      <section className="bg-surface">
+        <div className="container-page grid items-center gap-12 py-14 lg:grid-cols-2 lg:py-20">
+          <div>
             <span className="inline-flex items-center gap-2 rounded-full bg-brand-soft px-3 py-1 text-xs font-semibold text-brand">
               <ShieldCheck className="size-3.5" /> Perth, Western Australia
             </span>
             <h1 className="mt-5 text-4xl leading-tight font-semibold text-balance sm:text-5xl">
               Data Cabling &amp; NBN Services in Perth
             </h1>
-            <p className="mt-5 max-w-xl text-base text-white/90 sm:text-lg">
+            <p className="mt-5 max-w-xl text-base text-muted-foreground sm:text-lg">
               Need your NBN box moved, an FTTP pathway installed or a Cat6 data point for your
               home office? We provide fibre and Ethernet cabling for Perth homes and businesses,
               including two-storey houses, new builds and shop fitouts.
@@ -103,13 +92,13 @@ function Home() {
               <Button asChild size="lg">
                 <Link to="/contact">Get Free Quote</Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="bg-white text-slate-950">
+              <Button asChild size="lg" variant="outline">
                 <a href={site.phoneHref}>
                   <Phone className="size-4" /> Call {site.phone}
                 </a>
               </Button>
             </div>
-            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/90">
+            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
               {["NBN compliant workmanship", "Fully insured", "Residential & commercial"].map((t) => (
                 <li key={t} className="inline-flex items-center gap-2">
                   <CheckCircle2 className="size-4 text-brand" /> {t}
@@ -118,12 +107,17 @@ function Home() {
             </ul>
           </div>
 
-
+          <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-lift">
+            <img
+              src="/service-images/home-nbn-cat6.webp"
+              alt="Illustration of NBN installation at a two-storey home, an indoor NBN connection box and Cat6 RJ45 data outlets"
+              width={1774}
+              height={887}
+              fetchPriority="high"
+              className="h-auto w-full"
+            />
+          </div>
         </div>
-        <button type="button" className="absolute bottom-4 right-4 rounded-md border border-white/40 bg-slate-950/70 px-4 py-2 text-sm text-white" onClick={() => {
-          if (videoPlaying) { heroVideo.current?.pause(); setVideoPlaying(false); }
-          else { heroVideo.current?.play().then(() => setVideoPlaying(true)).catch(() => {}); }
-        }}>{videoPlaying ? "Pause background video" : "Play background video"}</button>
       </section>
 
       {/* Trust strip */}
