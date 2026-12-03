@@ -116,6 +116,28 @@ function Contact() {
         <ContactForm />
       </section>
 
+      <section id="work-with-us" aria-labelledby="work-with-us-heading" className="container-page scroll-mt-28 pb-16">
+        <div className="rounded-xl border border-border bg-surface p-6 sm:p-8">
+          <h2 id="work-with-us-heading" className="font-display text-2xl font-semibold">
+            Work With Us
+          </h2>
+          <p className="mt-3 max-w-2xl leading-relaxed">
+            We welcome enquiries from Perth builders, electricians, air-conditioning contractors and
+            property managers. If you need fibre, data cabling or NBN pathway work for a new build,
+            renovation or commercial fit-out, let’s talk about your project.
+          </p>
+          <p className="mt-3 max-w-2xl leading-relaxed">
+            Include your company name, the site suburb, the work required and your expected timeline.
+          </p>
+          <a
+            href={`mailto:${site.email}?subject=Trade%20partnership%20enquiry`}
+            className="mt-5 inline-flex rounded-lg bg-brand px-5 py-3 font-semibold text-white hover:opacity-90"
+          >
+            Email us about working together
+          </a>
+        </div>
+      </section>
+
       <section className="bg-surface py-16">
         <div className="container-page">
           <SectionHeading eyebrow="FAQ" title="Frequently asked questions" />
