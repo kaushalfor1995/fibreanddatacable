@@ -87,6 +87,19 @@ function Contact() {
             </ul>
           </div>
 
+          <section id="refer-and-earn" className="scroll-mt-28 rounded-xl border border-border bg-surface p-6">
+            <h2 className="font-display text-xl font-semibold">Refer &amp; Earn</h2>
+            <p className="mt-3 text-lg font-semibold text-brand">Earn 30 points per successful referral</p>
+            <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
+              <li>Share our website with a friend who needs fibre or data cabling.</li>
+              <li>Ask them to include your name in their enquiry when they contact us.</li>
+              <li>Once their job is completed and paid, we’ll confirm your 30 points.</li>
+            </ol>
+            <p className="mt-4 text-sm leading-relaxed">
+              To use your points towards a discount on your next job, mention them when requesting your quote. We’ll confirm your points and the available discount before you book.
+            </p>
+          </section>
+
           <div className="overflow-hidden rounded-xl border border-border shadow-card">
             <iframe
               title="Map of Perth, Western Australia service area"
