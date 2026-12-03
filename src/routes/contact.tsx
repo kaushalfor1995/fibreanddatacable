@@ -93,10 +93,10 @@ function Contact() {
             <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
               <li>Share our website with a friend who needs fibre or data cabling.</li>
               <li>Ask them to include your name in their enquiry when they contact us.</li>
-              <li>Once their job is completed and paid, we’ll confirm your 30 points.</li>
+              <li>Once their job is completed and paid, we’ll add 30 points and email you your updated points balance.</li>
             </ol>
             <p className="mt-4 text-sm leading-relaxed">
-              To use your points towards a discount on your next job, mention them when requesting your quote. We’ll confirm your points and the available discount before you book.
+              Each point is worth $1 off your next job, so 30 points gives you a $30 discount. Mention your points when requesting your next quote.
             </p>
           </section>
 
