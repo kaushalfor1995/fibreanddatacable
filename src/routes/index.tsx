@@ -65,14 +65,6 @@ function Home() {
 
   return (
     <>
-      <section id="redeem-offer" className="border-b border-border bg-brand-soft">
-        <div className="container-page py-5 text-base">
-          <p>
-            To claim this offer, contact us through our website and mention <strong>FIBRE50</strong> when requesting your quote.
-            {" "}<a href="/contact/" className="font-semibold text-brand underline underline-offset-4">Request a quote</a>
-          </p>
-        </div>
-      </section>
       {/* Hero */}
       <section className="bg-surface">
         <div className="container-page grid items-center gap-12 py-14 lg:grid-cols-2 lg:py-20">
