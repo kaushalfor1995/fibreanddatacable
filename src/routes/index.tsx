@@ -90,7 +90,7 @@ function Home() {
               <ShieldCheck className="size-3.5" /> Perth, Western Australia
             </span>
             <h1 className="mt-5 text-4xl leading-tight font-semibold text-balance sm:text-5xl">
-              Data Cabling &amp; NBN Services in Perth
+              Fibre and Data Cabling; and NBN Services in Perth
             </h1>
             <p className="mt-5 max-w-xl text-base text-muted-foreground sm:text-lg">
               Need to move your NBN connection box (NTD), prepare a fibre pathway for an FTTP
