@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { GalleryGrid } from "@/components/site/GalleryGrid";
+import { BeforeAfterComparison } from "@/components/site/BeforeAfterComparison";
 import { CtaBand } from "@/components/site/CtaBand";
 
 const url = "https://fibreanddatacable.com.au/gallery/";
@@ -46,19 +47,8 @@ function Gallery() {
             <h2 id="backup-installation-heading" className="mt-3 text-2xl font-bold sm:text-3xl">NBN backup power installation</h2>
             <p className="mt-3 max-w-2xl text-blue-100">A backup power unit fitted beneath the existing indoor NBN connection box. See the original setup and the installation below.</p>
           </div>
-          <div className="grid gap-6 p-5 sm:p-8 md:grid-cols-2">
-            <figure className="overflow-hidden rounded-xl border border-blue-100 bg-white">
-              <a href="/job-photos/nbn-backup-before.svg" target="_blank" rel="noopener noreferrer" aria-label="View before installation photo full size">
-                <img src="/job-photos/nbn-backup-before.svg" alt="Before: indoor NBN connection box with no backup power unit mounted beneath it" width="1152" height="1536" loading="lazy" className="aspect-[3/4] w-full object-contain" />
-              </a>
-              <figcaption className="px-5 py-4"><span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-slate-700">Before</span><p className="mt-3 text-sm text-slate-600">Existing indoor NBN connection box.</p></figcaption>
-            </figure>
-            <figure className="overflow-hidden rounded-xl border border-blue-200 bg-white">
-              <a href="/job-photos/nbn-backup-after.svg" target="_blank" rel="noopener noreferrer" aria-label="View after installation photo full size">
-                <img src="/job-photos/nbn-backup-after.svg" alt="After: NBN backup power unit installed on the wall beneath the indoor connection box" width="1152" height="1536" loading="lazy" className="aspect-[3/4] w-full object-contain" />
-              </a>
-              <figcaption className="px-5 py-4"><span className="rounded-full bg-blue-700 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">After</span><p className="mt-3 text-sm text-slate-600">Backup power unit installed beneath the connection box.</p></figcaption>
-            </figure>
+          <div className="p-5 sm:p-8">
+            <BeforeAfterComparison />
           </div>
         </section>
         <GalleryGrid />
