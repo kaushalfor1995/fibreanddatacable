@@ -27,7 +27,9 @@ export function GalleryGrid({ limit }: { limit?: number }) {
                 className="size-full object-contain bg-surface transition-transform duration-300 group-hover:scale-[1.03]"
               />
             </span>
-            <span className="block bg-card px-4 py-3 text-sm font-medium">{img.caption}</span>
+            <span className="block bg-card px-4 py-3 text-sm font-medium">{img.caption}
+              {img.location && <span className="mt-1 block text-muted-foreground">{img.location}</span>}
+            </span>
           </button>
         ))}
       </div>

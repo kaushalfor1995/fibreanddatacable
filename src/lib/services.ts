@@ -302,8 +302,8 @@ export const services: Service[] = [
 
 export const getService = (slug: string) => services.find((s) => s.slug === slug);
 
-export const galleryImages = [
-  { src: "/job-photos/nbn-external-box-brick-wall.jpg", alt: "External NBN utility box mounted on a brick wall with conduit entering below", caption: "External NBN utility box and conduit" },
+export const galleryImages: { src: string; alt: string; caption: string; location?: string }[] = [
+  { src: "/job-photos/nbn-external-box-brick-wall.jpg", alt: "External NBN utility box mounted on a brick wall with conduit entering below", caption: "External NBN utility box and conduit", location: "Morley, WA" },
   { src: "/job-photos/nbn-indoor-box-living-room.jpg", alt: "Indoor NBN connection box mounted on a painted wall", caption: "Indoor NBN connection box installation" },
   {
     "src": "/job-photos/nbn-fibre-connection-box.jpg",
