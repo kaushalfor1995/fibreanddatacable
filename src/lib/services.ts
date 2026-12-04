@@ -303,6 +303,9 @@ export const services: Service[] = [
 export const getService = (slug: string) => services.find((s) => s.slug === slug);
 
 export const galleryImages: { src: string; alt: string; caption: string; location?: string }[] = [
+  { src: "/job-photos/bayswater-fibre-testing.svg", alt: "Handheld fibre inspection display and optical connector", caption: "Fibre cable testing", location: "Bayswater, WA" },
+  { src: "/job-photos/leederville-external-nbn-box.svg", alt: "External NBN utility box mounted on a brick wall", caption: "External NBN utility box repair", location: "Leederville, WA" },
+  { src: "/job-photos/como-fttp-conduit.svg", alt: "Communications conduit laid in a trench beside brick paving", caption: "Communications conduit installation for NBN FTTP", location: "Como, WA" },
   { src: "/job-photos/nbn-external-box-brick-wall.jpg", alt: "External NBN utility box mounted on a brick wall with conduit entering below", caption: "External NBN utility box and conduit", location: "Morley, WA" },
   { src: "/job-photos/nbn-indoor-box-living-room.jpg", alt: "Indoor NBN connection box mounted on a painted wall", caption: "Indoor NBN connection box installation" },
   {
