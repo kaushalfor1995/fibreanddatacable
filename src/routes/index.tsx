@@ -12,9 +12,9 @@ import { services } from "@/lib/services";
 import { faqs, googleReviewsUrl, processSteps, site, whyChooseUs } from "@/lib/site";
 
 const url = "https://fibreanddatacable.com.au/";
-const title = "Data Cabling Perth | Home Ethernet & NBN Cabling";
+const title = "Data Cabling Perth | Cat6 Data Points & NBN Cabling";
 const description =
-  "Perth data cabling for homes and offices: Cat6 Ethernet outlets, network cabling, NBN box relocation and FTTP pathways. Request a free quote.";
+  "Need an Ethernet wall socket or another data point? We install and test Cat6 cabling and relocate NBN boxes across Perth. Request a free quote.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -129,7 +129,7 @@ function Home() {
         </p>
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {[
-            { slug: "data-cabling", title: "Home Ethernet cabling and RJ45 data outlets", text: "Cat6 data points for home offices, smart TVs and gaming desks, with cable runs between rooms and floors. Discuss cabling to a preferred router location or Wi-Fi access point." },
+            { slug: "data-cabling", title: "Cat6 Ethernet and data point installation", text: "Cat6 data points for home offices, smart TVs and gaming desks, with cable runs between rooms and floors. Discuss cabling to a preferred router location or Wi-Fi access point." },
             { slug: "network-cabling", title: "Office data cabling, racks and network cabinets", text: "Network outlets, patch panels and communications cabinets for office moves, shop fitouts and workplace refurbishments. Share your floor plan and proposed equipment locations." },
             { slug: "nbn-fttp-pathway", title: "NBN fibre pathways for new homes and upgrades", text: "Internal fibre pathways and conduit routes for FTTP upgrades, new builds and renovations, including proposed upstairs connection locations." },
             { slug: "fibre-optic-installation", title: "Fibre optic cabling for homes and businesses", text: "Fibre cable installation, termination and links between buildings. For an existing damaged cable, see our fibre splicing and repair services." },
@@ -139,6 +139,36 @@ function Home() {
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.text}</p>
             </Link>
           ))}
+        </div>
+      </section>
+
+      <section className="border-y border-border bg-surface">
+        <div className="container-page py-12">
+          <p className="text-sm font-semibold text-brand">Recent Perth project</p>
+          <h2 className="mt-2 text-2xl font-semibold">
+            NBN box relocation and Ethernet socket installation in Innaloo
+          </h2>
+          <p className="mt-4 max-w-3xl text-muted-foreground">
+            We moved the internal NBN connection box out of the bedroom to a spot that suited the
+            homeowner’s setup and installed an Ethernet wall socket where they needed a wired
+            connection.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
+            <Link
+              to="/services/$slug"
+              params={{ slug: "data-cabling" }}
+              className="font-semibold text-brand underline"
+            >
+              Ethernet data point installation
+            </Link>
+            <Link
+              to="/services/$slug"
+              params={{ slug: "nbn-box-relocation" }}
+              className="font-semibold text-brand underline"
+            >
+              NBN box relocation
+            </Link>
+          </div>
         </div>
       </section>
 
