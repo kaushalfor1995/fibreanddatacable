@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Phone, ShieldCheck, Star, Clock, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -10,7 +9,7 @@ import { GalleryGrid } from "@/components/site/GalleryGrid";
 import { FaqSection } from "@/components/site/FaqSection";
 import { CtaBand } from "@/components/site/CtaBand";
 import { services } from "@/lib/services";
-import { faqs, processSteps, site, whyChooseUs } from "@/lib/site";
+import { faqs, googleReviewsUrl, processSteps, site, whyChooseUs } from "@/lib/site";
 
 const url = "https://fibreanddatacable.com.au/";
 const title = "Data Cabling Perth | Home Ethernet & NBN Cabling";
@@ -50,18 +49,6 @@ export const Route = createFileRoute("/")({
 const featured = services[0]!;
 
 function Home() {
-  useEffect(() => {
-    const container = document.getElementById("soro-blog");
-    if (!container) return;
-    const script = document.createElement("script");
-    script.src = "https://app.trysoro.com/api/embed/d74fcfda-fe78-480c-a1a6-f5a5c96e9eb6";
-    script.defer = true;
-    container.after(script);
-    return () => {
-      script.remove();
-      container.replaceChildren();
-    };
-  }, []);
 
   return (
     <>
@@ -307,19 +294,23 @@ function Home() {
         <SectionHeading
           eyebrow="Customer Review"
           title="What our customers say"
-          subtitle="Rated 5 stars by homeowners and businesses across the Perth metro area."
+          subtitle="Selected Google reviews from homeowners and businesses across Perth."
         />
         <div className="mt-12">
           <ReviewsCarousel />
+          <a href={googleReviewsUrl} className="mt-6 inline-block font-semibold text-brand underline">View our Google reviews</a>
         </div>
       </section>
 
       <section id="blog" aria-labelledby="blog-heading" className="container-page py-16 lg:py-20">
-        <h2 id="blog-heading" className="text-3xl font-semibold">NBN &amp; Data Cabling Blog</h2>
+        <h2 id="blog-heading" className="text-3xl font-semibold">Perth Cabling Guides</h2>
         <p className="mt-3 mb-8 text-muted-foreground">
           Tips and guides for Perth homes and businesses.
         </p>
-        <div id="soro-blog" />
+        <Link to="/guides/ethernet-data-points-perth" className="block rounded-xl border border-border bg-card p-6 hover:shadow-lift">
+          <h3 className="text-xl font-semibold">Planning Ethernet data points in Perth</h3>
+          <p className="mt-2 text-muted-foreground">Decide where to put Cat6 outlets, understand what affects installation costs and prepare your quote request.</p>
+        </Link>
       </section>
 
       {/* FAQ */}
@@ -382,6 +373,19 @@ function Home() {
     Request a Free Quote
   </Link>
 </section>
+      <section aria-labelledby="perth-service-areas" className="container-page py-12">
+        <h2 id="perth-service-areas" className="text-3xl font-semibold">Cabling across Perth</h2>
+        <p className="mt-4 max-w-3xl leading-relaxed">
+          We take enquiries across the Perth metro area, including Joondalup, Wanneroo and Stirling to the north,
+          Midland and Armadale to the east and south-east, and Fremantle, Rockingham and the Perth CBD.
+        </p>
+        <p className="mt-3 max-w-3xl leading-relaxed">
+          Tell us your suburb and what you need, whether it’s a home Ethernet outlet, an NBN fibre pathway or
+          network cabling for an office fit-out. For a new build or renovation, include your project stage and
+          any plans that show where the cabling needs to go.
+        </p>
+        <Link to="/contact" className="mt-4 inline-block font-semibold text-brand underline">Ask about cabling in your suburb</Link>
+      </section>
       <CtaBand />
 
       <section className="container-page py-16">
