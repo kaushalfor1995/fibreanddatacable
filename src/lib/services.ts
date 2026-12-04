@@ -27,6 +27,7 @@ export const services: Service[] = [
   {
     slug: "nbn-fttp-pathway",
     title: "NBN FTTP Pathway",
+    heading: "NBN FTTP Pathway Installation in Perth",
     icon: "Route",
     featured: true,
     short:
@@ -36,7 +37,7 @@ export const services: Service[] = [
     seo: {
       title: "NBN FTTP Pathway Installation Perth | Fibre & Data Cabling",
       description:
-        "Need an NBN FTTP pathway in Perth? We install internal fibre pathways and lead-in conduit and assess blocked conduits. Request a free quote.",
+        "NBN FTTP fibre pathways and conduit in Perth for upgrades, new builds and two-storey homes. Ask about an upstairs NBN box location or request a quote.",
     },
     quoteDetails:
       "Tell us your Perth suburb, property type and where you’d like the indoor NBN box. Mention any known blocked conduit, long driveway or route between floors. If you have photos of the existing conduit and proposed box location, have them handy so we can discuss the route with you.",
@@ -262,14 +263,15 @@ export const services: Service[] = [
   {
     slug: "nbn-box-relocation",
     title: "NBN Box Relocation",
+    heading: "NBN Box (NTD) Relocation in Perth",
     icon: "Route",
     short: "Move your indoor NBN FTTP connection box to a more practical location in your Perth home or business.",
     description:
       "Need to move your indoor NBN connection box from a bedroom or garage to another room? We assess the existing fibre cable and your preferred location, then plan a route for the connection box, also called the NTD. We confirm what work can be done before quoting.",
     seo: {
-      title: "NBN Box Relocation Perth | Fibre & Data Cabling",
+      title: "NBN Box (NTD) Relocation Perth | Fibre & Data Cabling",
       description:
-        "Need to move your indoor NBN FTTP box in Perth? We assess cable access and your preferred location. Send your job details for a free quote.",
+        "Need to move your indoor NBN box (NTD) in Perth? We assess the fibre route and your preferred location, including moves between floors.",
     },
     quoteDetails:
       "Tell us your Perth suburb, where the NBN box is now and where you want it moved. Mention the property type, whether the route crosses floors and whether there is a power point near the proposed position. Photos of both locations and any visible conduit can help us assess access.",

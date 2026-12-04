@@ -14,7 +14,7 @@ import { faqs, googleReviewsUrl, processSteps, site, whyChooseUs } from "@/lib/s
 const url = "https://fibreanddatacable.com.au/";
 const title = "Data Cabling Perth | Cat6 Data Points & NBN Cabling";
 const description =
-  "Need an Ethernet wall socket or another data point? We install and test Cat6 cabling and relocate NBN boxes across Perth. Request a free quote.";
+  "Perth Cat6 data point installation, NBN box (NTD) relocation and FTTP pathways for single- and two-storey homes. Request a free quote.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -63,9 +63,9 @@ function Home() {
               Data Cabling &amp; NBN Services in Perth
             </h1>
             <p className="mt-5 max-w-xl text-base text-muted-foreground sm:text-lg">
-              Need your NBN box moved, an FTTP pathway installed or a Cat6 data point for your
-              home office? We provide fibre and Ethernet cabling for Perth homes and businesses,
-              including two-storey houses, new builds and shop fitouts.
+              Need to move your NBN connection box (NTD), prepare a fibre pathway for an FTTP
+              upgrade or add a Cat6 data point? We help Perth homes and businesses, including
+              two-storey homes that need a fibre route upstairs.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild size="lg">
@@ -122,7 +122,7 @@ function Home() {
       </section>
 
       <section className="container-page py-16 lg:py-20">
-        <h2 className="text-2xl font-semibold">Home internet and office network cabling in Perth</h2>
+        <h2 className="text-2xl font-semibold">NBN and data cabling services in Perth</h2>
         <p className="mt-4 max-w-3xl text-muted-foreground">
           Looking for an Ethernet wall socket, cabling to a different room or a network cabinet for your business?
           Choose the service that matches your project, or send us photos and your Perth suburb for a quote.
@@ -131,10 +131,18 @@ function Home() {
           {[
             { slug: "data-cabling", title: "Cat6 Ethernet and data point installation", text: "Cat6 data points for home offices, smart TVs and gaming desks, with cable runs between rooms and floors. Discuss cabling to a preferred router location or Wi-Fi access point." },
             { slug: "network-cabling", title: "Office data cabling, racks and network cabinets", text: "Network outlets, patch panels and communications cabinets for office moves, shop fitouts and workplace refurbishments. Share your floor plan and proposed equipment locations." },
-            { slug: "nbn-fttp-pathway", title: "NBN fibre pathways for new homes and upgrades", text: "Internal fibre pathways and conduit routes for FTTP upgrades, new builds and renovations, including proposed upstairs connection locations." },
+            { slug: "nbn-box-relocation", title: "NBN box (NTD) relocation", text: "Move your indoor NBN connection box from a bedroom or garage to a better spot. We assess fibre access, the cable route and your preferred location before quoting." },
+            { slug: "nbn-fttp-pathway", title: "NBN FTTP pathway installation", text: "Prepare a fibre or conduit route for an FTTP upgrade, renovation or new build, from the external entry point to your proposed indoor NBN box location." },
+            { slug: "nbn-fttp-pathway", hash: "two-storey-fttp", title: "NBN FTTP pathways for two-storey homes", text: "Want the NBN box upstairs? We assess whether the fibre can run through an existing route, a wall or roof space, or via neat external conduit." },
             { slug: "fibre-optic-installation", title: "Fibre optic cabling for homes and businesses", text: "Fibre cable installation, termination and links between buildings. For an existing damaged cable, see our fibre splicing and repair services." },
           ].map((item) => (
-            <Link key={item.slug} to="/services/$slug" params={{ slug: item.slug }} className="rounded-xl border border-border p-6 hover:shadow-lift">
+            <Link
+              key={item.hash ?? item.slug}
+              to="/services/$slug"
+              params={{ slug: item.slug }}
+              hash={item.hash}
+              className="rounded-xl border border-border p-6 hover:shadow-lift"
+            >
               <h3 className="font-display text-lg font-semibold text-brand">{item.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.text}</p>
             </Link>
