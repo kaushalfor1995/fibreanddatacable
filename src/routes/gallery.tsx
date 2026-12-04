@@ -66,7 +66,7 @@ function Gallery() {
           <video controls playsInline preload="none" poster="/job-photos/conduit-video-poster.jpg" className="mx-auto max-h-[70vh] w-full bg-slate-950" aria-label="Video of external communications conduit route">
             <source src="/job-photos/conduit-work-video.mp4" type="video/mp4" />
           </video>
-          <p className="px-4 py-3 text-sm font-medium">External communications conduit — work video</p>
+          <p className="px-4 py-3 text-sm font-medium">External communications conduit — work video<span className="mt-1 block text-muted-foreground">Guildford, WA</span></p>
         </div>
       </section>
 

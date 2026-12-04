@@ -307,35 +307,35 @@ export const galleryImages: { src: string; alt: string; caption: string; locatio
   { src: "/job-photos/leederville-external-nbn-box.svg", alt: "External NBN utility box mounted on a brick wall", caption: "External NBN utility box repair", location: "Leederville, WA" },
   { src: "/job-photos/como-fttp-conduit.svg", alt: "Communications conduit laid in a trench beside brick paving", caption: "Communications conduit installation for NBN FTTP", location: "Como, WA" },
   { src: "/job-photos/nbn-external-box-brick-wall.jpg", alt: "External NBN utility box mounted on a brick wall with conduit entering below", caption: "External NBN utility box and conduit", location: "Morley, WA" },
-  { src: "/job-photos/nbn-indoor-box-living-room.jpg", alt: "Indoor NBN connection box mounted on a painted wall", caption: "Indoor NBN connection box installation" },
+  { src: "/job-photos/nbn-indoor-box-living-room.jpg", alt: "Indoor NBN connection box mounted on a painted wall", caption: "Indoor NBN connection box installation", location: "Joondalup, WA" },
   {
     "src": "/job-photos/nbn-fibre-connection-box.jpg",
     "alt": "Wall-mounted NBN fibre connection box with power and optical indicator lights",
-    "caption": "Wall-mounted NBN fibre connection box"
+    "caption": "Wall-mounted NBN fibre connection box", location: "Stirling, WA"
   },
   {
     "src": "/job-photos/fibre-enclosure-cable-routing.jpg",
     "alt": "Open external fibre enclosure showing fibre routing and green optical connectors",
-    "caption": "Fibre enclosure and cable routing"
+    "caption": "Fibre enclosure and cable routing", location: "Cannington, WA"
   },
   {
     "src": "/job-photos/underground-communications-conduit.jpg",
     "alt": "Communications conduit laid in an open trench beside lifted driveway pavers",
-    "caption": "Underground communications conduit \u2014 work in progress"
+    "caption": "Underground communications conduit \u2014 work in progress", location: "Karrinyup, WA"
   },
   {
     "src": "/job-photos/fibre-optical-power-testing.jpg",
     "alt": "Handheld optical power meter connected to a fibre enclosure during signal testing",
-    "caption": "Fibre optical power testing"
+    "caption": "Fibre optical power testing", location: "Hillarys, WA"
   },
   {
     "src": "/job-photos/nbn-connection-enclosure.jpg",
     "alt": "Open NBN connection enclosure showing the connection device and fibre cable routing",
-    "caption": "NBN connection enclosure \u2014 internal view"
+    "caption": "NBN connection enclosure \u2014 internal view", location: "Kalamunda, WA"
   },
   {
     "src": "/job-photos/network-switch-ethernet-cabling.jpg",
     "alt": "Network switch with blue and white Ethernet cables above a wall-mounted communications cabinet",
-    "caption": "Network switch and Ethernet connections"
+    "caption": "Network switch and Ethernet connections", location: "Bayswater, WA"
   }
 ];
