@@ -17,7 +17,14 @@ export default defineConfig({
     tailwindcss(),
     tanstackStart({
       server: { entry: "server" },
-      prerender: { enabled: true, crawlLinks: true, failOnError: true },
+      prerender: {
+        enabled: true,
+        crawlLinks: true,
+        failOnError: true,
+        // Linked public files (such as the gallery photos) are copied as binary assets.
+        // Prerendering them as pages would overwrite those files with decoded text.
+        filter: ({ path }) => !/\.[^/]+$/.test(path.split(/[?#]/, 1)[0] ?? ""),
+      },
       pages,
     }),
     nitro(),
