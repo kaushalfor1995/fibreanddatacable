@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Phone, ShieldCheck, Star, Clock, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -49,6 +50,35 @@ export const Route = createFileRoute("/")({
 const featured = services[0]!;
 
 function Home() {
+  useEffect(() => {
+    const container = document.getElementById("soro-blog");
+    if (!container) return;
+
+    // Old article links point to the homepage with a ?post= slug.
+    const scrollToArticle = new URLSearchParams(window.location.search).has("post");
+    const observer = scrollToArticle
+      ? new MutationObserver(() => {
+          if (!container.querySelector(".soro-blog-article")) return;
+          observer?.disconnect();
+          container.scrollIntoView({ block: "start" });
+        })
+      : undefined;
+    observer?.observe(container, { childList: true, subtree: true });
+
+    const script = document.createElement("script");
+    script.src = "https://app.trysoro.com/api/embed/d74fcfda-fe78-480c-a1a6-f5a5c96e9eb6";
+    script.async = true;
+    script.onerror = () => {
+      container.textContent = "The latest articles couldn’t load. Please try again later.";
+    };
+    container.after(script);
+
+    return () => {
+      observer?.disconnect();
+      script.remove();
+      container.replaceChildren();
+    };
+  }, []);
 
   return (
     <>
@@ -349,6 +379,10 @@ function Home() {
           <h3 className="text-xl font-semibold">Planning Ethernet data points in Perth</h3>
           <p className="mt-2 text-muted-foreground">Decide where to put Cat6 outlets, understand what affects installation costs and prepare your quote request.</p>
         </Link>
+        <div className="mt-10">
+          <h3 className="text-xl font-semibold">Latest articles</h3>
+          <div id="soro-blog" className="mt-4 scroll-mt-28" />
+        </div>
       </section>
 
       {/* FAQ */}
