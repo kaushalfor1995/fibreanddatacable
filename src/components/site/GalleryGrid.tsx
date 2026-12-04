@@ -28,7 +28,9 @@ export function GalleryGrid({ limit }: { limit?: number }) {
               />
             </span>
             <span className="block bg-card px-4 py-3 text-sm font-medium">{img.caption}
-              {img.location && <span className="mt-1 block text-muted-foreground">{img.location}</span>}
+              {img.location && (
+                <span className="mt-1 block text-muted-foreground">{img.location}</span>
+              )}
             </span>
           </button>
         ))}
