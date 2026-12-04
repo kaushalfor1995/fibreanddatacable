@@ -59,8 +59,8 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold tracking-wide uppercase">Service Area</h4>
           <p className="mt-4 text-sm text-muted-foreground">
-            Servicing the greater Perth metropolitan area including Joondalup, Wanneroo, Stirling,
-            Fremantle, Rockingham, Armadale, Midland and the Perth CBD.
+            We service all suburbs across the Greater Perth metropolitan area, including Joondalup,
+            Wanneroo, Stirling, Fremantle, Rockingham, Armadale, Midland and the Perth CBD.
           </p>
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
             <li>
