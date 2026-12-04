@@ -152,6 +152,42 @@ function ServiceDetail() {
         </section>
       )}
 
+      {service.slug === "nbn-fttp-pathway" && (
+        <section
+          id="two-storey-fttp"
+          aria-labelledby="two-storey-fttp-title"
+          className="container-page scroll-mt-28 pb-16 lg:pb-20"
+        >
+          <div className="rounded-xl border border-border bg-surface p-6 sm:p-8">
+            <h2 id="two-storey-fttp-title" className="text-2xl font-semibold">
+              NBN FTTP pathways for two-storey homes in Perth
+            </h2>
+            <p className="mt-3 max-w-3xl text-muted-foreground">
+              If you want your new NBN box upstairs, we assess the route from the accessible
+              entry point to the proposed room. Depending on the house, options may include
+              existing conduit, an internal route through an accessible wall or roof space, or
+              surface-mounted conduit outside.
+            </p>
+            <p className="mt-3 max-w-3xl text-muted-foreground">
+              For a quote, send your suburb, an outside photo of the entry point if visible, and
+              a photo of the upstairs location. Let us know if there is a power point nearby.
+              If your NBN box is already installed, see our{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "nbn-box-relocation" }}
+                className="text-brand underline"
+              >
+                NBN box (NTD) relocation service
+              </Link>
+              .
+            </p>
+            <Button asChild className="mt-6">
+              <Link to="/contact">Get a two-storey FTTP pathway quote</Link>
+            </Button>
+          </div>
+        </section>
+      )}
+
       {service.slug === "data-cabling" && (
         <section className="container-page pb-16 lg:pb-20">
           <div className="rounded-xl border border-border bg-surface p-6">
