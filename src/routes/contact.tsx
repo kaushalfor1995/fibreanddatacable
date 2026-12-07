@@ -4,6 +4,7 @@ import { SectionHeading } from "@/components/site/SectionHeading";
 import { ContactForm } from "@/components/site/ContactForm";
 import { FaqSection } from "@/components/site/FaqSection";
 import { faqs, site } from "@/lib/site";
+import { getQuoteService } from "@/lib/quote-service";
 
 const url = "https://fibreanddatacable.com.au/contact/";
 const title = "Contact Us | Fibre & Data Cabling Perth | 0470 661 700";
@@ -11,6 +12,10 @@ const description =
   "Contact Fibre & Data Cabling in Perth for fibre optic, NBN FTTP pathway, data cabling and CCTV enquiries. Call 0470 661 700 or send an enquiry online.";
 
 export const Route = createFileRoute("/contact")({
+  validateSearch: (search: Record<string, unknown>): { service?: NonNullable<ReturnType<typeof getQuoteService>> } => {
+    const service = getQuoteService(search["service"]);
+    return service ? { service } : {};
+  },
   head: () => ({
     meta: [
       { title },
@@ -41,6 +46,7 @@ export const Route = createFileRoute("/contact")({
 });
 
 function Contact() {
+  const { service } = Route.useSearch();
   return (
     <>
       <section className="border-b border-border bg-surface">
@@ -113,7 +119,7 @@ function Contact() {
           </div>
         </div>
 
-        <ContactForm />
+        <ContactForm key={service ?? "general"} initialService={service} />
       </section>
 
       <section id="work-with-us" aria-labelledby="work-with-us-heading" className="container-page scroll-mt-28 pb-16">

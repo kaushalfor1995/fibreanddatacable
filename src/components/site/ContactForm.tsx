@@ -5,20 +5,26 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { services } from "@/lib/services";
+import { getQuoteService, quoteDetailsByService, type QuoteService } from "@/lib/quote-service";
+import { getService, services } from "@/lib/services";
 
 const schema = z.object({
   name: z.string().trim().min(2, "Please enter your name").max(100),
   company: z.string().trim().max(120).optional(),
   phone: z.string().trim().min(6, "Please enter a valid phone number").max(30),
   email: z.string().trim().email("Please enter a valid email address").max(255),
+  job_address: z.string().trim().min(1, "Please enter the full job address").max(240),
   service: z.string().trim().min(1, "Please select a service").max(120),
   message: z.string().trim().min(10, "Please tell us a little about the job").max(2000),
 });
 
 type Errors = Partial<Record<keyof z.infer<typeof schema>, string>>;
 
-export function ContactForm() {
+export function ContactForm({ initialService }: { initialService?: QuoteService | undefined }) {
+  const [selectedService, setSelectedService] = useState(
+    () => (initialService ? getService(initialService)?.title : "") ?? "",
+  );
+  const serviceSlug = getQuoteService(services.find((service) => service.title === selectedService)?.slug);
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [serverError, setServerError] = useState("");
@@ -106,11 +112,28 @@ try {
           <Input id="email" name="email" type="email" autoComplete="email" maxLength={255} />
         </Field>
         <div className="sm:col-span-2">
+          <Field label="Job Address" name="job_address" error={errors.job_address} required>
+            <Input
+              id="job_address"
+              name="job_address"
+              maxLength={240}
+              placeholder="Street number and name, suburb and postcode"
+              aria-describedby="job-address-help"
+              aria-invalid={Boolean(errors.job_address)}
+              required
+            />
+            <p id="job-address-help" className="text-xs text-muted-foreground">
+              Please enter the full address where the work is needed, including the unit number if applicable.
+            </p>
+          </Field>
+        </div>
+        <div className="sm:col-span-2">
           <Field label="Service Required" name="service" error={errors.service} required>
             <select
               id="service"
               name="service"
-              defaultValue=""
+              value={selectedService}
+              onChange={(e) => setSelectedService(e.currentTarget.value)}
               className="flex h-9 w-full rounded-md border border-input bg-transparent px-3 py-1 text-base shadow-xs outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 md:text-sm"
             >
               <option value="" disabled>
@@ -127,7 +150,18 @@ try {
         </div>
         <div className="sm:col-span-2">
           <Field label="Message" name="message" error={errors.message} required>
-            <Textarea id="message" name="message" rows={5} maxLength={2000} />
+            {serviceSlug && (
+              <p id="quote-message-help" className="text-sm text-muted-foreground">
+                {quoteDetailsByService[serviceSlug]}
+              </p>
+            )}
+            <Textarea
+              id="message"
+              name="message"
+              rows={5}
+              maxLength={2000}
+              aria-describedby={serviceSlug ? "quote-message-help" : undefined}
+            />
           </Field>
         </div>
       </div>

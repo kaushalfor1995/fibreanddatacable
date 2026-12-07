@@ -2,13 +2,16 @@ import { Link } from "@tanstack/react-router";
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { site } from "@/lib/site";
+import type { QuoteService } from "@/lib/quote-service";
 
 export function CtaBand({
   title = "Ready to get started?",
   body = "Tell us about your project and we'll get back to you with a clear, competitive quote.",
+  quoteService,
 }: {
   title?: string;
   body?: string;
+  quoteService?: QuoteService | undefined;
 }) {
   return (
     <section className="border-y border-border bg-brand-soft">
@@ -19,7 +22,7 @@ export function CtaBand({
         </div>
         <div className="flex flex-wrap justify-center gap-3">
           <Button asChild size="lg">
-            <Link to="/contact">Get Free Quote</Link>
+            <Link to="/contact/" search={quoteService ? { service: quoteService } : {}}>Get Free Quote</Link>
           </Button>
           <Button asChild size="lg" variant="outline">
             <a href={site.phoneHref}>

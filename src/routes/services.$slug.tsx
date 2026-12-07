@@ -5,6 +5,7 @@ import { ServiceIcon } from "@/components/site/ServiceIcon";
 import { CtaBand } from "@/components/site/CtaBand";
 import { getService, services } from "@/lib/services";
 import { site } from "@/lib/site";
+import { getQuoteService } from "@/lib/quote-service";
 
 export const Route = createFileRoute("/services/$slug")({
   loader: ({ params }) => {
@@ -55,6 +56,7 @@ export const Route = createFileRoute("/services/$slug")({
 function ServiceDetail() {
   const { service } = Route.useLoaderData();
   const photo = service.detailImage;
+  const quoteService = getQuoteService(service.slug);
   const others =
     service.relatedSlugs?.map(getService).filter((related) => related !== undefined) ??
     services.filter((candidate) => candidate.slug !== service.slug).slice(0, 3);
@@ -82,7 +84,7 @@ function ServiceDetail() {
             <p className="mt-4 max-w-xl text-base text-muted-foreground">{service.description}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild size="lg">
-                <Link to="/contact">Get Free Quote</Link>
+                <Link to="/contact/" search={quoteService ? { service: quoteService } : {}}>Get Free Quote</Link>
               </Button>
               <Button asChild size="lg" variant="outline">
                 <a href={site.phoneHref}>
@@ -182,7 +184,7 @@ function ServiceDetail() {
               .
             </p>
             <Button asChild className="mt-6">
-              <Link to="/contact">Get a two-storey FTTP pathway quote</Link>
+              <Link to="/contact/" search={{ service: "nbn-fttp-pathway" }}>Get a two-storey FTTP pathway quote</Link>
             </Button>
           </div>
         </section>
@@ -235,7 +237,7 @@ function ServiceDetail() {
         </div>
       </section>
 
-      <CtaBand title={`Need ${service.title.toLowerCase()} in Perth?`} />
+      <CtaBand title={`Need ${service.title.toLowerCase()} in Perth?`} quoteService={quoteService} />
     </>
   );
 }
