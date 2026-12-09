@@ -13,7 +13,7 @@ const schema = z.object({
   company: z.string().trim().max(120).optional(),
   phone: z.string().trim().min(6, "Please enter a valid phone number").max(30),
   email: z.string().trim().email("Please enter a valid email address").max(255),
-  job_address: z.string().trim().min(1, "Please enter the full job address").max(240),
+  job_address: z.string().trim().max(240).optional().transform((value) => value || undefined),
   service: z.string().trim().min(1, "Please select a service").max(120),
   message: z.string().trim().min(10, "Please tell us a little about the job").max(2000),
 });
@@ -112,7 +112,7 @@ try {
           <Input id="email" name="email" type="email" autoComplete="email" maxLength={255} />
         </Field>
         <div className="sm:col-span-2">
-          <Field label="Job Address" name="job_address" error={errors.job_address} required>
+          <Field label="Job Address (optional)" name="job_address" error={errors.job_address}>
             <Input
               id="job_address"
               name="job_address"
@@ -120,10 +120,9 @@ try {
               placeholder="Street number and name, suburb and postcode"
               aria-describedby="job-address-help"
               aria-invalid={Boolean(errors.job_address)}
-              required
             />
             <p id="job-address-help" className="text-xs text-muted-foreground">
-              Please enter the full address where the work is needed, including the unit number if applicable.
+              If you know the full job address, include it to help us check access before quoting. Include the unit number if applicable.
             </p>
           </Field>
         </div>
