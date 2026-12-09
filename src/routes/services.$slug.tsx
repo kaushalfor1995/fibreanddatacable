@@ -191,6 +191,24 @@ function ServiceDetail() {
       )}
 
       {service.slug === "data-cabling" && (
+        <section aria-labelledby="innaloo-data-point-heading" className="container-page pb-12">
+          <div className="rounded-xl border border-border bg-surface p-6 sm:p-8">
+            <p className="text-sm font-semibold text-brand">Recent Perth job</p>
+            <h2 id="innaloo-data-point-heading" className="mt-2 text-2xl font-semibold">
+              Ethernet wall socket installation in Innaloo
+            </h2>
+            <p className="mt-3 max-w-2xl text-muted-foreground">
+              We installed an Ethernet wall socket where the homeowner needed a wired connection and
+              moved their indoor NBN box out of the bedroom to suit their setup.
+            </p>
+            <Link to="/" hash="innaloo-cabling-project" className="mt-4 inline-block font-semibold text-brand underline">
+              See the Innaloo cabling project
+            </Link>
+          </div>
+        </section>
+      )}
+
+      {service.slug === "data-cabling" && (
         <section className="container-page pb-16 lg:pb-20">
           <div className="rounded-xl border border-border bg-surface p-6">
             <h2 className="text-xl font-semibold">Planning Ethernet points for your home?</h2>

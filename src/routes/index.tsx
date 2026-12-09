@@ -159,7 +159,7 @@ function Home() {
         </p>
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {[
-            { slug: "data-cabling", title: "Cat6 Ethernet and data point installation", text: "Cat6 data points for home offices, smart TVs and gaming desks, with cable runs between rooms and floors. Discuss cabling to a preferred router location or Wi-Fi access point." },
+            { slug: "data-cabling", title: "Cat6 data point installation in Perth", text: "Cat6 data points for home offices, smart TVs and gaming desks, with cable runs between rooms and floors. Discuss cabling to a preferred router location or Wi-Fi access point." },
             { slug: "network-cabling", title: "Office data cabling, racks and network cabinets", text: "Network outlets, patch panels and communications cabinets for office moves, shop fitouts and workplace refurbishments. Share your floor plan and proposed equipment locations." },
             { slug: "nbn-box-relocation", title: "NBN box (NTD) relocation", text: "Move your indoor NBN connection box from a bedroom or garage to a better spot. We assess fibre access, the cable route and your preferred location before quoting." },
             { slug: "nbn-fttp-pathway", title: "NBN FTTP pathway installation", text: "Prepare a fibre or conduit route for an FTTP upgrade, renovation or new build, from the external entry point to your proposed indoor NBN box location." },
@@ -180,7 +180,7 @@ function Home() {
         </div>
       </section>
 
-      <section className="border-y border-border bg-surface">
+      <section id="innaloo-cabling-project" className="scroll-mt-28 border-y border-border bg-surface">
         <div className="container-page py-12">
           <p className="text-sm font-semibold text-brand">Recent Perth project</p>
           <h2 className="mt-2 text-2xl font-semibold">
@@ -197,7 +197,7 @@ function Home() {
               params={{ slug: "data-cabling" }}
               className="font-semibold text-brand underline"
             >
-              Ethernet data point installation
+              Cat6 data point installation in Perth
             </Link>
             <Link
               to="/services/$slug"
@@ -382,6 +382,50 @@ function Home() {
         <div className="mt-10">
           <h3 className="text-xl font-semibold">Latest articles</h3>
           <div id="soro-blog" className="mt-4 scroll-mt-28" />
+          <aside
+            aria-labelledby="guide-services-heading"
+            className="mt-8 rounded-xl border border-border bg-surface p-5 sm:p-6"
+          >
+            <h3 id="guide-services-heading" className="text-xl font-semibold">
+              Need help with your NBN cabling in Perth?
+            </h3>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Choose the service that fits your job. Each page explains what’s involved and how to get a quote.
+            </p>
+            <ul className="mt-5 grid gap-4 md:grid-cols-3">
+              <li>
+                <Link
+                  to="/services/$slug/"
+                  params={{ slug: "nbn-box-relocation" }}
+                  className="font-semibold text-brand underline underline-offset-4"
+                >
+                  NBN box (NTD) relocation
+                </Link>
+                <p className="mt-1 text-sm text-muted-foreground">Move an existing indoor NBN box to another room.</p>
+              </li>
+              <li>
+                <Link
+                  to="/services/$slug/"
+                  params={{ slug: "nbn-fttp-pathway" }}
+                  className="font-semibold text-brand underline underline-offset-4"
+                >
+                  NBN FTTP pathway installation
+                </Link>
+                <p className="mt-1 text-sm text-muted-foreground">Prepare a cable route before a fibre upgrade.</p>
+              </li>
+              <li>
+                <Link
+                  to="/services/$slug/"
+                  params={{ slug: "nbn-fttp-pathway" }}
+                  hash="two-storey-fttp"
+                  className="font-semibold text-brand underline underline-offset-4"
+                >
+                  FTTP pathways for two-storey homes
+                </Link>
+                <p className="mt-1 text-sm text-muted-foreground">Plan a route between floors to your preferred box location.</p>
+              </li>
+            </ul>
+          </aside>
         </div>
       </section>
 
