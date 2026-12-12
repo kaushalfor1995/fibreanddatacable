@@ -235,6 +235,12 @@ export const services: Service[] = [
     short: "Scheduled and reactive maintenance to keep your fibre and data network performing.",
     description:
       "Ongoing maintenance for business networks — inspections, testing, re-termination, moves and changes, and documentation updates — so small issues are found before they become downtime.",
+    questions: [
+      {
+        q: "Can you test existing network cabling before an office move or refurbishment?",
+        a: "Yes. We can inspect and test existing data cabling, identify faulty connections and assess whether outlets need re-termination or replacement. Tell us your Perth suburb, the number of workstations or outlets involved and when you need the work completed so we can plan the maintenance around your office move.",
+      },
+    ],
     image: "/job-photos/network-switch-ethernet-cabling.jpg",
     alt: "Network switch and Ethernet cabling at a wall-mounted communications cabinet",
     points: [
