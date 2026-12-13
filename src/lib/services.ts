@@ -68,6 +68,12 @@ export const services: Service[] = [
     },
     quoteDetails:
       "Tell us the Perth suburb, where the fibre needs to start and finish, and the estimated cable length. Let us know if you already have conduit, racks or patch panels, and whether the installation needs to happen outside business hours.",
+    questions: [
+      {
+        q: "Do I need single-mode (SMF) or multimode (MMF) fibre cabling?",
+        a: "The choice depends on the link distance, required network speed and compatible optical transceivers at each end. Single-mode fibre is commonly used for longer links, while multimode fibre can suit shorter connections. We install both types in Perth. When requesting a quote, tell us whether you are connecting existing network equipment or installing a new fibre link, and include the approximate distance and equipment model if known.",
+      },
+    ],
     relatedSlugs: ["fibre-splicing", "network-cabling", "nbn-fttp-pathway"],
     image: "/job-photos/fibre-enclosure-cable-routing.jpg",
     alt: "Open fibre enclosure showing optical connectors and fibre cable routing",
