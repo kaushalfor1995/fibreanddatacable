@@ -133,6 +133,10 @@ export const services: Service[] = [
         q: "What information helps when an Ethernet wall socket is not working?",
         a: "Tell us which outlet is affected, whether it previously worked and whether other wired connections still work. Include photos of the outlet and the router or patch panel connections. These details help us discuss whether a cabling assessment is appropriate; an internet problem does not always mean the fixed cable needs replacing.",
       },
+      {
+        q: "Do I need Cat6 or Cat6A cabling for my Ethernet data points?",
+        a: "Cat6 is suitable for many home networks, including wired connections for computers, smart TVs and gaming consoles. Cat6A is designed to support 10 Gigabit Ethernet over a compliant channel up to 100 metres when used with compatible equipment. We install both in Perth. Tell us your property type, proposed outlet locations and network requirements so we can quote the appropriate cabling for your project.",
+      },
     ],
     relatedSlugs: ["network-cabling", "nbn-fttp-pathway", "network-maintenance"],
     image: cat6Outlet,
